@@ -11,7 +11,7 @@
 					<key>kind</key>
 					<string>software-package</string>
 					<key>url</key>
-					<string>https://benj-tan.github.io/downloads/cloud-poker-ai-ios-3.0.30-260-e425fa9f.ipa</string>
+					<string>https://benj-tan.github.io/downloads/cloud-poker-ai-ios-3.0.32-264-14d04f20.ipa</string>
 				</dict>
 			</array>
 			<key>metadata</key>
@@ -19,7 +19,7 @@
 				<key>bundle-identifier</key>
 				<string>com.il8k.tt</string>
 				<key>bundle-version</key>
-				<string>260</string>
+				<string>264</string>
 				<key>kind</key>
 				<string>software</string>
 				<key>title</key>

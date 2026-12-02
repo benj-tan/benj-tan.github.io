@@ -3,18 +3,18 @@
   "base_url": "https://benj-tan.github.io",
   "channel": "test",
   "ios": {
-    "version": "3.0.30",
-    "build": "260",
+    "version": "3.0.32",
+    "build": "264",
     "bundle_id": "com.il8k.tt",
     "display_name": "DL Vision",
     "default_server_url": "ws://34.92.43.40:8080",
     "minimum_os": "16.6",
     "signing": "ad-hoc; registered devices only",
     "valid_until_utc": "2027-08-24T05:56:40Z",
-    "source_commit": "e425fa9f5596eb163c51f1d5315b369618f35a61",
-    "file": "/downloads/cloud-poker-ai-ios-3.0.30-260-e425fa9f.ipa",
-    "sha256": "000fefe47f8c7a1f987e24f946e259928b532813fedb1970c999e0c14eaca71f",
-    "bytes": 2390171
+    "source_commit": "14d04f206a8cd5fa7c729d5fe3f5ac52d3b5e6e7",
+    "file": "/downloads/cloud-poker-ai-ios-3.0.32-264-14d04f20.ipa",
+    "sha256": "17f9af624fa9ffa4d5fa25189d7a7e5c2e1ee56c590806d879725990cddd232f",
+    "bytes": 2404811
   },
   "android": {
     "version": "3.0.34",
