@@ -1,0 +1,31 @@
+{
+  "released": "2026-12-02",
+  "base_url": "https://benj-tan.github.io",
+  "channel": "test",
+  "ios": {
+    "version": "3.0.30",
+    "build": "260",
+    "bundle_id": "com.il8k.tt",
+    "display_name": "DL Vision",
+    "default_server_url": "ws://34.92.43.40:8080",
+    "minimum_os": "16.6",
+    "signing": "ad-hoc; registered devices only",
+    "valid_until_utc": "2027-08-24T05:56:40Z",
+    "source_commit": "e425fa9f5596eb163c51f1d5315b369618f35a61",
+    "file": "/downloads/cloud-poker-ai-ios-3.0.30-260-e425fa9f.ipa",
+    "sha256": "000fefe47f8c7a1f987e24f946e259928b532813fedb1970c999e0c14eaca71f",
+    "bytes": 2390171
+  },
+  "android": {
+    "version": "3.0.34",
+    "build": "50",
+    "package_id": "com.cloudpokerai.android",
+    "minimum_os": "10",
+    "signing": "debug",
+    "default_server_url": "ws://34.92.43.40:8080",
+    "source_commit": "8ec5b739072e68c38d9e3b792124067a0b6d849b",
+    "file": "/downloads/cloud-poker-ai-android-3.0.34-50-8ec5b73-debug.apk",
+    "sha256": "6865a8fc18d188be8e728c1e7c7f25b5aded3b0e3af9473b62273af023533670",
+    "bytes": 4976017
+  }
+}
